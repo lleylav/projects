@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+}
+header{
+    background-color: white;
+    height: 100px;
+}
+#icon{
+    float: left;
+    height: 100px;
+    width: 100px;
+    margin-left: 30px;
+}
+h1{
+    float: left;
+    padding: 10px;
+    margin-left: 30px;
+    font-family: "Roboto Condensed";
+    font-display: block;
+}
+h3{
+    float: left;
+    margin-left: 30px;
+    margin-top: 40px;
+    font-family: "Roboto Condensed";
+    font-weight: light;
+}
+.navbar{
+    background-color: rgb(143, 190, 143);
+    height: 50px;
+    width: 100%;
+}
+.navbar ul{
+    list-style-type: none;
+}
+.navbar a{
+    text-decoration: none;
+    font-size: larger;
+    color: white;
+}
+
+.navbar li{
+    text-align: center;
+    float: left;
+    display: block;
+    padding: 15px;
+    margin-right: 70px;
+}
+.navbar li:hover{
+    background-color: rgb(104, 110, 107);
+}
+
+#assignment{
+    float: right;
+    margin-right: 50px;
+    margin-top: 7px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+    height: 35px;
+    width: 200px;
+    font-size: large;
+}
